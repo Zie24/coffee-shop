@@ -1,0 +1,229 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root{
+    --main-color:rgb(224, 138, 81);
+    --seconed-color:black;
+    --third-color:white;
+}
+/* Start Header Section */
+.Coffee{
+    background-color: var(--seconed-color);
+    height: 700PX;
+}
+.Coffee .header img,.contactus img{
+width: 100px;
+height: 100px;
+margin: 10px 0;
+cursor: pointer;
+
+}
+.Coffee .header ul{
+ display:flex;
+ list-style: none;
+ font-size: 20;
+ margin-left: 700px;
+ margin-top: -80px;
+ cursor: pointer;
+}
+.Coffee .header ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: var(--main-color);
+    margin-left: 20px;
+    padding-right: 10px;
+
+}
+.Coffee .header ul li a:hover{
+ color: var(--third-color);
+ font-size: 17.1px;
+ transition: .3s;
+}
+.Coffee  button , .about button{
+    background-color: var(--third-color);
+    color: var( --main-color);
+    border: solid 2px var(--main-color);
+    border-radius: 60px;
+    text-transform: uppercase;
+    font-weight: bold; 
+    margin-left: 20px;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+    
+}
+
+.Coffee .content  button a{
+    text-decoration: none;
+    color: var( --main-color); 
+
+}
+.Coffee .content button :hover{
+ 
+    color: var( --third-color); 
+
+}
+
+.Coffee li button:hover,.content button:hover, .about button:hover{
+    background-color: var(--main-color);
+    color: var(--third-color);
+}
+.Coffee .background{
+   float: right;
+    margin-top: 80px; 
+    
+}
+.content{
+color: var(--third-color);
+width: 500px;
+margin-top:120px ;
+margin-left: 60px;
+}
+
+.Coffee .content h2,.about .contentab h2{
+text-transform: uppercase;
+margin: 20px 30px;
+}
+/* End Header  Section */
+/* Start About Section */
+.about img{
+    margin-top: 200px;
+    width: 35%;
+    margin-left: 1000PX;
+}
+.about .contentab{
+    width: 300px;
+    margin-top: -400px;
+    margin-bottom: 200px;
+    margin-left: 30px;
+    line-height: 25px;
+}
+/* End About Section */
+/* Start menu-sec  Section  */
+.menu-sec {
+   width: 100%;
+    height: 60%;
+    flex-wrap:wrap;
+    background-color: var(--main-color);
+}
+.menu-sec .menu{
+       display: flex;
+      padding: 20px;
+      
+ }
+.card img{
+    width: 300px;
+    height: 200px;
+    object-fit:contain;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card .text strong{
+color: rgb(2, 105, 88);
+font-size: 20px;
+font-weight: bold;
+margin-left: 30px;
+}
+/* End menu-sec  Section */
+/* Start contactus Section */
+.contactus {
+    width: 100%;
+    margin-top: 100px;
+  background-color: var(--seconed-color);  
+  color: var(--third-color);
+}
+.contactus .content{
+    margin: 0 200px;
+  justify-content: space-between;
+    display: flex;
+}
+.contactus .sec1{
+ flex-direction: column;
+}
+.socialm h2{
+  text-align: center;
+}
+.socialm i{
+    color: var(--main-color);
+    margin: 30px 20px;
+    cursor: pointer;
+}
+.contactus p{
+    text-align: center;
+}
+/* End contactus Section */
+/* //Media Quary */
+/* Responsive Design */
+@media (max-width: 768px) {
+    .Coffee {
+      height: auto;
+      padding-bottom: 40px;
+    }
+  
+    .Coffee .header ul {
+      flex-direction: column;
+      align-items: center;
+      font-size: 16px;
+      margin: 0;
+      padding: 0;
+    }
+  
+    .Coffee .header ul li {
+      margin: 10px 0;
+    }
+  
+    .Coffee .background {
+      width: 100%;
+      height: auto;
+      margin: 20px 0;
+    }
+  
+    .Coffee .content {
+      width: 90%;
+      margin: 0 auto;
+      text-align: center;
+    }
+  
+    .about img {
+      width: 90%;
+      margin: 20px auto;
+      display: block;
+    }
+  
+    .about .contentab {
+      width: 90%;
+      margin: 20px auto;
+      text-align: center;
+    }
+  
+    .menu-sec .menu {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .card img {
+      width: 90%;
+      height: auto;
+    }
+  
+    .contactus .content {
+      flex-direction: column;
+      align-items: center;
+      margin: 0;
+    }
+  
+    .contactus .sec1,
+    .contactus .sec2,
+    .socialm {
+      text-align: center;
+      margin: 15px 0;
+    }
+  
+    .contactus p {
+      font-size: 14px;
+      padding: 10px;
+    }
+  }
+  

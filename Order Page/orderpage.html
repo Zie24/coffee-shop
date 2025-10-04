@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Now - Coffee Shop</title>
+  <style>
+    :root{
+    --main-color:rgb(224, 138, 81);
+    --seconed-color:black;
+    --third-color:white;
+  }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    height: 100vh;
+     background-image: url('../images/Blank\ 3\ Grids\ Collage.png');
+    background-size:100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    }
+
+    .order-now {
+    background-color: rgba(0, 0, 0, 0.75);
+  
+     
+      padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px var(--main-color);
+    text-align: center;
+    width: 350px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .order-now h2 {
+      margin-bottom: 20px;
+    color: var(--main-color);
+    }
+
+    .order-now input,
+    .order-now select,
+    .order-now textarea {
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+ 
+
+    }
+
+    .order-now button {
+      width: 100%;
+      padding: 12px;
+   
+    background-color: var(--main-color);
+    color:var(--third-color);
+    
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .order-now button:hover {
+  box-shadow:  3px  3px 5px  #c0b6b6;
+    }
+
+    .message {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-align: center;
+      display: none;
+    }
+
+    .success {
+      background-color: #dff0d8;
+      color: #3c763d;
+    }
+
+   
+  </style>
+</head>
+<body>
+  <section class="order-now">
+    <h2>Order Your Coffee</h2>
+    <form id="orderForm">
+      <input type="text" placeholder="Your Name" required>
+      
+      <select required>
+        <option value="">Select Coffee</option>
+        <option>Espresso</option>
+        <option>Latte</option>
+        <option>Cappuccino</option>
+        <option>Mocha</option>
+      </select>
+      
+      <select required>
+        <option value="">Select Size</option>
+        <option>Small</option>
+        <option>Medium</option>
+        <option>Large</option>
+      </select>
+      
+      <textarea placeholder="Any notes? (e.g., less sugar)"></textarea>
+      
+      <button type="submit">Place Order</button>
+    </form>
+    <div id="formMessage" class="message"></div>
+  </section>
+
+  <script>
+    const form = document.getElementById("orderForm");
+    const messageBox = document.getElementById("formMessage");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = form.querySelector("input").value.trim();
+      const coffee = form.querySelectorAll("select")[0].value;
+      const size = form.querySelectorAll("select")[1].value;
+
+      if (name && coffee && size) {
+        messageBox.textContent = ` Thank you ${name}! Your order is on the way.`;
+        messageBox.className = "message success";
+        messageBox.style.display = "block";
+        form.reset();
+      } 
+    });
+    
+  </script>
+</body>
+</html>
